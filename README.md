@@ -8,11 +8,11 @@
 
 Engineering verifiable data systems, explainable ML pipelines, and real-time full-stack platforms.
 
-Cairo, Egypt · Helwan National University · Data Science
+Los Angeles, CA, USA · Helwan National University · Data Science
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-mrwhatsit00001--byte-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mrwhatsit00001-byte)
+[![GitHub](https://img.shields.io/badge/GitHub-Ziad%20Khaled-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mrwhatsit00001-byte)
 [![University](https://img.shields.io/badge/HNU-Data%20Science-6366F1?style=for-the-badge&logo=academia&logoColor=white)](#education)
 [![Open to Collaborate](https://img.shields.io/badge/Open%20to-Collaborate-14B8A6?style=for-the-badge)](#lets-work-together)
 
@@ -265,7 +265,7 @@ flowchart LR
 
 ```mermaid
 graph TB
-    ROOT(["github.com/mrwhatsit00001-byte"])
+    ROOT(["Ziad Khaled · GitHub Portfolio"])
 
     subgraph BD["Big Data and Compilers"]
         B1["SparkWeave-Arabic"]
@@ -573,7 +573,7 @@ timeline
 
 ## Education
 
-### Helwan National University (HNU) — Cairo, Egypt
+### Helwan National University (HNU)
 
 **B.Sc. in Data Science** · Faculty of Computers & Information Technology *(2023 – 2027)*
 
