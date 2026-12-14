@@ -18,7 +18,7 @@ Cairo, Egypt · Helwan National University · Data Science
 
 <br/>
 
-![Followers](https://img.shields.io/github/followers/mrwhatsit00001-byte?style=for-the-badge&logo=github&label=Followers&color=8B5CF6)
+![Systems Built](https://img.shields.io/badge/Systems%20Built-11%20End--to--End-8B5CF6?style=for-the-badge)
 ![Profile Views](https://komarev.com/ghpvc/?username=mrwhatsit00001-byte&style=for-the-badge&color=0EA5E9&label=PROFILE+VIEWS)
 ![SparkWeave Tests](https://img.shields.io/badge/SparkWeave%20Tests-1%2C546%20Verified-10B981?style=for-the-badge&logo=pytest&logoColor=white)
 ![DataCamp](https://img.shields.io/badge/DataCamp-6%20Certifications-03EF62?style=for-the-badge&logo=datacamp&logoColor=05192D)
@@ -48,7 +48,7 @@ Cairo, Egypt · Helwan National University · Data Science
 | [Certifications](#certifications) | [Contribution Activity](#contribution-activity) |
 | [Recent Activity](#recent-activity) | [All Public Repositories](#all-public-repositories) |
 | [Roadmap](#roadmap) | [Languages and Topics](#languages-and-topics) |
-| [Let's Work Together](#lets-work-together) | |
+| [Engineering Highlights](#engineering-highlights) | [Let's Work Together](#lets-work-together) |
 
 </details>
 
@@ -122,13 +122,13 @@ What I focus on shipping:
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-1E293B?style=for-the-badge&logo=threedotjs&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-1E293B?style=for-the-badge&logo=flask&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![Express](https://img.shields.io/badge/Express-1E293B?style=for-the-badge&logo=express&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Socket.IO](https://img.shields.io/badge/Socket.IO%20%26%20WS-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
+![Socket.IO](https://img.shields.io/badge/Socket.IO%20%26%20WS-1E293B?style=for-the-badge&logo=socketdotio&logoColor=white)
 ![ESP32](https://img.shields.io/badge/ESP32%20FreeRTOS-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
 
 ### DevOps, Testing and Scientific Tooling
@@ -159,32 +159,34 @@ What I focus on shipping:
 
 <div align="center">
 
-### [SparkWeave-Arabic](https://github.com/mrwhatsit00001-byte/SparkWeave-Arabic)
+### [SparkWeave-Arabic](#project-spotlight-sparkweave-arabic)
 
 ![PySpark](https://img.shields.io/badge/PySpark%204.2-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
 ![Python](https://img.shields.io/badge/Python%203.12-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Z3 SMT](https://img.shields.io/badge/Z3%20SMT-8B5CF6?style=flat-square)
 ![Tests](https://img.shields.io/badge/Pytest-1%2C546%20Collected-10B981?style=flat-square&logo=pytest&logoColor=white)
 ![Speedup](https://img.shields.io/badge/Speedup-Up%20to%2020.4x-0EA5E9?style=flat-square)
+![Repo](https://img.shields.io/badge/Repo-Private%20Research-475569?style=flat-square)
 
 Verified Semantic UDF Synthesizer translating Arabic NLP Python UDFs into native Spark SQL via AST gating, CEGIS repair, Z3 SMT, and mutation auditing (`94 UDFs · 765-entry SHA-256 manifest · SIGMOD-workshop paper`)
 
 <br/>
 
-### [Smart Anti-Proxy Classroom & Attendance Digital Twin (v2.6)](https://github.com/mrwhatsit00001-byte/smart-anti-proxy-classroom-twin)
+### [Smart Anti-Proxy Classroom & Attendance Digital Twin (v2.6)](#smart-anti-proxy-classroom-digital-twin-flow)
 
-![Flask](https://img.shields.io/badge/Flask%20%2B%20WS-000000?style=flat-square&logo=flask&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask%20%2B%20WS-1E293B?style=flat-square&logo=flask&logoColor=white)
 ![React](https://img.shields.io/badge/React%20%2B%20Three.js-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![MySQL](https://img.shields.io/badge/MySQL%203NF-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![ONNX](https://img.shields.io/badge/ONNX%20Anti--Spoof-005CED?style=flat-square&logo=onnx&logoColor=white)
 ![SHAP](https://img.shields.io/badge/SHAP%20%2B%20PySpark-EC4899?style=flat-square)
 ![ESP32](https://img.shields.io/badge/ESP32%20FreeRTOS-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![Repo](https://img.shields.io/badge/Capstone-Private%20Pre--Defense-475569?style=flat-square)
 
 7-student cross-track HNU Graduation Project (`ROB + DSC + MMD`): 2FA RFID + Face + Passive/Blink Liveness, fail-secure offline LittleFS sync, `AES-256-GCM` + `HMAC-SHA256`, explainable `SHAP` At-Risk ML, Safe NLP router, `PySpark` 250k–1M benchmark, and a live `Three.js` 3D Digital Twin (`AT-01`–`AT-11`)
 
 <br/>
 
-### Explainability-Guided MARL — Dual-Role TreeSHAP (`feature/xai-shap`)
+### [Explainability-Guided MARL — Dual-Role TreeSHAP (`feature/xai-shap`)](#dual-role-online-treeshap-in-marl)
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![TreeSHAP](https://img.shields.io/badge/Dual--Role%20TreeSHAP-EC4899?style=flat-square)
@@ -196,7 +198,7 @@ Active online TreeSHAP integration inside cooperative Multi-Agent RL (`JointFSDA
 
 <br/>
 
-### MIZAN — Egyptian Arabic Legal RAG Assistant
+### [MIZAN — Egyptian Arabic Legal RAG Assistant](#mizan-arabic-legal-rag-pipeline-states)
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![AraBERT](https://img.shields.io/badge/AraBERT%20%2B%20BiLSTM-6366F1?style=flat-square)
@@ -207,12 +209,13 @@ Multi-stage Arabic legal QA chaining 5 neural models (`AraBERT` 7-domain classif
 
 <br/>
 
-### [Music Streaming Service Ontology — OWL 2 DL & SPARQL 1.1](https://github.com/mrwhatsit00001-byte/Music-Streaming-Service-Ontology)
+### [Music Streaming Service Ontology — OWL 2 DL & SPARQL 1.1](#knowledge-graphs-and-semantic-web)
 
 ![OWL 2 DL](https://img.shields.io/badge/OWL%202%20DL-6366F1?style=flat-square)
 ![HermiT](https://img.shields.io/badge/HermiT-100%25%20Consistent-10B981?style=flat-square)
 ![SPARQL](https://img.shields.io/badge/SPARQL%201.1-0EA5E9?style=flat-square)
 ![VOWL](https://img.shields.io/badge/VOWL%202%20Explorer-14B8A6?style=flat-square)
+![Repo](https://img.shields.io/badge/Academic-Private%20Until%20Grading-475569?style=flat-square)
 
 W3C OWL 2 DL knowledge graph (`21 classes · 14 object properties · 17 data properties · 61 typed individuals · 0 profile violations`), automated HermiT + SPARQL 1.1 verification suite, 300-DPI VOWL diagram, and interactive web explorer
 
@@ -222,7 +225,7 @@ W3C OWL 2 DL knowledge graph (`21 classes · 14 object properties · 17 data pro
 
 ## Project Spotlight: SparkWeave-Arabic
 
-[**SparkWeave-Arabic**](https://github.com/mrwhatsit00001-byte/SparkWeave-Arabic) is a solo-authored research system that compiles slow, pure-Python user-defined functions (UDFs) operating on **Arabic natural-language text** (diacritics/tashkeel, hamza normalization, teh-marbuta, tatweel, 3-valued-logic `NULL` semantics) directly into **Catalyst-native Apache Spark 4.2 SQL** — backed by an AST safety gate, deterministic + LLM synthesis, counterexample-guided repair (CEGIS), Z3 SMT augmentation, and calibrated mutation testing.
+**SparkWeave-Arabic** *(private research repository — public release planned alongside paper submission)* is a solo-authored research system that compiles slow, pure-Python user-defined functions (UDFs) operating on **Arabic natural-language text** (diacritics/tashkeel, hamza normalization, teh-marbuta, tatweel, 3-valued-logic `NULL` semantics) directly into **Catalyst-native Apache Spark 4.2 SQL** — backed by an AST safety gate, deterministic + LLM synthesis, counterexample-guided repair (CEGIS), Z3 SMT augmentation, and calibrated mutation testing.
 
 ```mermaid
 flowchart LR
@@ -480,7 +483,7 @@ timeline
 
 | Project | Description | Tech | Status |
 |---|---|---|---|
-| [**SparkWeave-Arabic**](https://github.com/mrwhatsit00001-byte/SparkWeave-Arabic) | Verified semantic UDF synthesizer compiling Python Arabic NLP UDFs into Catalyst-native Spark 4.2 SQL with AST gating, CEGIS repair, Z3 SMT, mutation testing (158/158 resolved), 1,546 tests, and SIGMOD-workshop LaTeX paper | ![PySpark](https://img.shields.io/badge/-PySpark%204.2-E25A1C?style=flat-square&logo=apachespark&logoColor=white) ![Z3](https://img.shields.io/badge/-Z3%20SMT-8B5CF6?style=flat-square) ![Pytest](https://img.shields.io/badge/-1%2C546%20Tests-10B981?style=flat-square) | ![Flagship](https://img.shields.io/badge/Flagship-v0.2.0-0EA5E9?style=flat-square) |
+| **SparkWeave-Arabic** | Verified semantic UDF synthesizer compiling Python Arabic NLP UDFs into Catalyst-native Spark 4.2 SQL with AST gating, CEGIS repair, Z3 SMT, mutation testing (158/158 resolved), 1,546 tests, and SIGMOD-workshop LaTeX paper | ![PySpark](https://img.shields.io/badge/-PySpark%204.2-E25A1C?style=flat-square&logo=apachespark&logoColor=white) ![Z3](https://img.shields.io/badge/-Z3%20SMT-8B5CF6?style=flat-square) ![Pytest](https://img.shields.io/badge/-1%2C546%20Tests-10B981?style=flat-square) | ![Flagship](https://img.shields.io/badge/Flagship-Private%20v0.2.0-0EA5E9?style=flat-square) |
 | **PySpark Multi-Semester Scalability Benchmark** | End-to-end attendance analytics benchmark comparing PySpark vs Pandas pipelines from 250k to 1M rows inside the Smart Classroom analytics service | ![PySpark](https://img.shields.io/badge/-PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white) ![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white) | ![Verified](https://img.shields.io/badge/Benchmark-AT--10-14B8A6?style=flat-square) |
 
 ---
@@ -500,8 +503,8 @@ timeline
 
 | Project | Description | Tech | Status |
 |---|---|---|---|
-| [**Smart Anti-Proxy Classroom & Attendance Digital Twin**](https://github.com/mrwhatsit00001-byte/smart-anti-proxy-classroom-twin) | Cross-track HNU Graduation Project (`v2.6`): ESP32 FreeRTOS + Nano PID, ONNX anti-spoofing, Flask + `AES-256-GCM` + `HMAC-SHA256`, 18-table 3NF MySQL, SHAP At-Risk ML, Safe NLP router, `Three.js` 3D Twin, Codespaces 1-click launch, and `AT-01`–`AT-11` tests | ![Flask](https://img.shields.io/badge/-Flask-000000?style=flat-square&logo=flask&logoColor=white) ![Three.js](https://img.shields.io/badge/-Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) | ![Release](https://img.shields.io/badge/Graduation-v2.6-10B981?style=flat-square) |
-| **BYD EV Service Center — 3D Full-Stack Dashboard** | Arabic RTL / English EV service center platform featuring an interactive procedural Three.js / React Three Fiber 3D electric sedan, phone booking lookup, JWT + bcrypt admin portal, and Express + SQLite REST API | ![React](https://img.shields.io/badge/-React%20%2B%20R3F-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Express](https://img.shields.io/badge/-Express-000000?style=flat-square&logo=express&logoColor=white) ![SQLite](https://img.shields.io/badge/-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) | ![Full-Stack](https://img.shields.io/badge/UI-3D%20RTL-0EA5E9?style=flat-square) |
+| **Smart Anti-Proxy Classroom & Attendance Digital Twin** | Cross-track HNU Graduation Project (`v2.6`): ESP32 FreeRTOS + Nano PID, ONNX anti-spoofing, Flask + `AES-256-GCM` + `HMAC-SHA256`, 18-table 3NF MySQL, SHAP At-Risk ML, Safe NLP router, `Three.js` 3D Twin, Codespaces 1-click launch, and `AT-01`–`AT-11` tests | ![Flask](https://img.shields.io/badge/-Flask-1E293B?style=flat-square&logo=flask&logoColor=white) ![Three.js](https://img.shields.io/badge/-Three.js-1E293B?style=flat-square&logo=threedotjs&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) | ![Release](https://img.shields.io/badge/Capstone-Private%20v2.6-10B981?style=flat-square) |
+| **BYD EV Service Center — 3D Full-Stack Dashboard** | Arabic RTL / English EV service center platform featuring an interactive procedural Three.js / React Three Fiber 3D electric sedan, phone booking lookup, JWT + bcrypt admin portal, and Express + SQLite REST API | ![React](https://img.shields.io/badge/-React%20%2B%20R3F-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Express](https://img.shields.io/badge/-Express-1E293B?style=flat-square&logo=express&logoColor=white) ![SQLite](https://img.shields.io/badge/-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) | ![Full-Stack](https://img.shields.io/badge/UI-3D%20RTL-0EA5E9?style=flat-square) |
 | **ERP Equipment Management Platform** | Full-stack enterprise resource planning & equipment lifecycle management system | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) | ![Active](https://img.shields.io/badge/Build-Full--Stack-6366F1?style=flat-square) |
 | **Bug Tracking System (Java Swing)** | Multi-role desktop application (`Admin`, `PM`, `Developer`, `Tester`) showcasing clean OOP architecture, CSV persistence, email event logging, and automated performance reporting | ![Java](https://img.shields.io/badge/-Java%20Swing-ED8B00?style=flat-square&logo=openjdk&logoColor=white) | ![OOP](https://img.shields.io/badge/COM%20210-Complete-14B8A6?style=flat-square) |
 
@@ -511,7 +514,7 @@ timeline
 
 | Project | Description | Tech | Status |
 |---|---|---|---|
-| [**Music Streaming Service Ontology (DSC404)**](https://github.com/mrwhatsit00001-byte/Music-Streaming-Service-Ontology) | W3C OWL 2 DL ontology verified 100% consistent with HermiT (0 violations): 21 classes (5 defined `≡`), 14 object properties (3 inverse pairs + property chain), 17 data properties, 61 typed individuals, 10 DL queries, 4 SPARQL 1.1 queries, 300-DPI VOWL 2 diagram, and interactive web explorer | ![OWL 2 DL](https://img.shields.io/badge/-OWL%202%20DL-6366F1?style=flat-square) ![SPARQL](https://img.shields.io/badge/-SPARQL%201.1-0EA5E9?style=flat-square) ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) | ![HermiT](https://img.shields.io/badge/HermiT-0%20Violations-10B981?style=flat-square) |
+| **Music Streaming Service Ontology (DSC404)** | W3C OWL 2 DL ontology verified 100% consistent with HermiT (0 violations): 21 classes (5 defined `≡`), 14 object properties (3 inverse pairs + property chain), 17 data properties, 61 typed individuals, 10 DL queries, 4 SPARQL 1.1 queries, 300-DPI VOWL 2 diagram, and interactive web explorer | ![OWL 2 DL](https://img.shields.io/badge/-OWL%202%20DL-6366F1?style=flat-square) ![SPARQL](https://img.shields.io/badge/-SPARQL%201.1-0EA5E9?style=flat-square) ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) | ![HermiT](https://img.shields.io/badge/HermiT-0%20Violations-10B981?style=flat-square) |
 
 ---
 
@@ -598,6 +601,16 @@ timeline
 
 ---
 
+## Engineering Highlights
+
+- **Solo-authored `SparkWeave-Arabic`** — **1,546 pytest tests** (129/129 passing on live Spark 4.2 + JDK 17), **765 SHA-256 manifest entries**, **53/53 (100.0%)** strict compiler coverage, **158/158** proof-carrying mutation audit (**adjusted MS = 1.0**), and up to **20.4×** single-node speedup over Python UDFs.
+- **Cross-Track Graduation Capstone (`v2.6`)** — Architected fail-closed security (`AES-256-GCM`, `HMAC-SHA256`, nonce replay protection), 18-table 3NF MySQL schema, explainable `SHAP` At-Risk ML, `PySpark` 250k–1M benchmark, and **11 automated acceptance tests (`AT-01`–`AT-11`)**.
+- **XAI Integration & Diagnostics Lead (`feature/xai-shap`)** — Built online Dual-Role `TreeSHAP` directly inside `JointFSDAEnv` across 3 extreme-imbalance benchmarks (`577.9:1` Fraud, UCI Diabetes, `647.5:1` NSL-KDD) with **15/15 passing tests** and 4 UML 2.5 diagrams.
+- **Zero-Violation W3C OWL 2 DL Ontology** — Automated HermiT Java reasoner + SPARQL 1.1 verification across 21 classes, 14 object properties, and 61 typed individuals (**100% consistent, 0 profile violations**).
+- **6 Verified DataCamp Credentials** — PyTorch Deep Learning (Intro + Intermediate), 12-hour Image Processing in Python, Data Science, Artificial Intelligence, and Generative AI.
+
+---
+
 ## Contribution Activity
 
 <div align="center">
@@ -618,7 +631,13 @@ timeline
 
 <br/>
 
-<img src="https://streak-stats.demolab.com/?user=mrwhatsit00001-byte&theme=tokyonight&hide_border=true&ring=38BDF8&fire=8B5CF6&currStreakLabel=38BDF8" alt="GitHub Streak Stats" />
+| Engineering Verification Metric | Verified Count |
+|---|---|
+| **SparkWeave-Arabic Automated Tests** | `1,546` collected (`1,537` passed + `9` skipped, `0` failed) |
+| **SHA-256 Reproducibility Manifest** | `765` append-only entries (`manifest v3`, `ledger L665`) |
+| **Smart Classroom Acceptance Suite** | `11 / 11` end-to-end tests (`AT-01` through `AT-11`) |
+| **Online TreeSHAP MARL Test Suite** | `15 / 15` unit & live `JointFSDAEnv` rollout tests |
+| **OWL 2 DL HermiT Consistency Audit** | `0` W3C profile violations · `10` DL + `4` SPARQL 1.1 queries |
 
 </div>
 
@@ -686,7 +705,7 @@ gantt
 ![MARL](https://img.shields.io/badge/-Multi--Agent%20RL-0EA5E9?style=flat-square)
 ![Arabic NLP](https://img.shields.io/badge/-Arabic%20NLP%20%26%20RAG-14B8A6?style=flat-square)
 ![OWL 2 DL](https://img.shields.io/badge/-OWL%202%20DL%20%26%20SPARQL-6366F1?style=flat-square)
-![Three.js Twins](https://img.shields.io/badge/-3D%20Digital%20Twins-000000?style=flat-square)
+![Three.js Twins](https://img.shields.io/badge/-3D%20Digital%20Twins-1E293B?style=flat-square)
 ![Imbalanced ML](https://img.shields.io/badge/-Imbalanced%20Tabular%20ML-189AB4?style=flat-square)
 ![Full-Stack](https://img.shields.io/badge/-Full--Stack%20Engineering-3178C6?style=flat-square)
 
@@ -726,6 +745,6 @@ Interested in collaborating on **Data Science**, **PySpark & Verified ML Systems
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:14B8A6,50:6366F1,100:0EA5E9&height=140&section=footer&animation=twinkling" alt="footer" />
 
-<sub>© 2026 Ziad Khaled · Licensed under <a href="https://github.com/mrwhatsit00001-byte/mrwhatsit00001-byte/blob/main/LICENSE">MIT</a></sub>
+<sub>© 2026 Ziad Khaled · Licensed under <a href="LICENSE">MIT</a></sub>
 
 </div>

@@ -21,10 +21,12 @@ jobs:
           gh api "/users/${OWNER}/events/public?per_page=100" > /tmp/events.json
           python3 - <<'PY'
           import json
+          import os
           import pathlib
           import re
           import subprocess
 
+          owner = os.environ.get("OWNER", "")
           try:
               events = json.load(open("/tmp/events.json", encoding="utf-8"))
           except Exception:
@@ -43,14 +45,24 @@ jobs:
           lines = []
           for e in events:
               try:
+                  actor = (e.get("actor") or {}).get("login", "")
+                  if actor.endswith("[bot]"):
+                      continue
                   t = e.get("type", "")
-                  repo = e.get("repo", {}).get("name", "")
+                  repo = (e.get("repo") or {}).get("name", "")
                   if not repo or not repo_exists(repo):
                       continue
                   rurl = f"https://github.com/{repo}"
                   payload = e.get("payload", {}) or {}
-                  if t == "PushEvent" and payload.get("commits"):
-                      n = len(payload["commits"])
+                  if t == "PushEvent":
+                      commits = payload.get("commits") or []
+                      # Skip automated README sync commits
+                      if commits and all(
+                          (c.get("message") or "").startswith(("chore: update recent activity", "chore: sync public repositories"))
+                          for c in commits
+                      ):
+                          continue
+                      n = len(commits) or payload.get("distinct_size") or payload.get("size") or 1
                       lines.append(f"- Pushed {n} commit{'s' if n > 1 else ''} to [{repo}]({rurl})")
                   elif t == "ReleaseEvent":
                       rel = payload.get("release", {}) or {}
