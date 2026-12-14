@@ -12,14 +12,14 @@ Los Angeles, CA, USA · Helwan National University · Data Science
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Ziad%20Khaled-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mrwhatsit00001-byte)
+[![GitHub](https://img.shields.io/badge/GitHub-Ziad%20Khaled-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ziad-khaled-ai)
 [![University](https://img.shields.io/badge/HNU-Data%20Science-6366F1?style=for-the-badge&logo=academia&logoColor=white)](#education)
 [![Open to Collaborate](https://img.shields.io/badge/Open%20to-Collaborate-14B8A6?style=for-the-badge)](#lets-work-together)
 
 <br/>
 
 ![Systems Built](https://img.shields.io/badge/Systems%20Built-11%20End--to--End-8B5CF6?style=for-the-badge)
-![Profile Views](https://komarev.com/ghpvc/?username=mrwhatsit00001-byte&style=for-the-badge&color=0EA5E9&label=PROFILE+VIEWS)
+![Profile Views](https://komarev.com/ghpvc/?username=ziad-khaled-ai&style=for-the-badge&color=0EA5E9&label=PROFILE+VIEWS)
 ![SparkWeave Tests](https://img.shields.io/badge/SparkWeave%20Tests-1%2C546%20Verified-10B981?style=for-the-badge&logo=pytest&logoColor=white)
 ![DataCamp](https://img.shields.io/badge/DataCamp-6%20Certifications-03EF62?style=for-the-badge&logo=datacamp&logoColor=05192D)
 ![License](https://img.shields.io/badge/License-MIT-0EA5E9?style=for-the-badge&logo=opensourceinitiative&logoColor=white)
@@ -70,7 +70,7 @@ What I focus on shipping:
 
 <div align="center">
 
-[GitHub](https://github.com/mrwhatsit00001-byte) &nbsp;·&nbsp; [SparkWeave-Arabic](#project-spotlight-sparkweave-arabic) &nbsp;·&nbsp; [Architecture Portfolio](#architecture-and-visual-portfolio) &nbsp;·&nbsp; [Certifications](#certifications)
+[GitHub](https://github.com/ziad-khaled-ai) &nbsp;·&nbsp; [SparkWeave-Arabic](#project-spotlight-sparkweave-arabic) &nbsp;·&nbsp; [Architecture Portfolio](#architecture-and-visual-portfolio) &nbsp;·&nbsp; [Certifications](#certifications)
 
 </div>
 
@@ -616,17 +616,17 @@ timeline
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mrwhatsit00001-byte/mrwhatsit00001-byte/output/snake.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mrwhatsit00001-byte/mrwhatsit00001-byte/output/snake-light.svg" />
-  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/mrwhatsit00001-byte/mrwhatsit00001-byte/output/snake.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ziad-khaled-ai/ziad-khaled-ai/output/snake.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ziad-khaled-ai/ziad-khaled-ai/output/snake-light.svg" />
+  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/ziad-khaled-ai/ziad-khaled-ai/output/snake.svg" width="100%" />
 </picture>
 
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mrwhatsit00001-byte/mrwhatsit00001-byte/output-3d/profile-night-rainbow.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mrwhatsit00001-byte/mrwhatsit00001-byte/output-3d/profile-green-animate.svg" />
-  <img alt="3D Contribution Graph" src="https://raw.githubusercontent.com/mrwhatsit00001-byte/mrwhatsit00001-byte/output-3d/profile-night-rainbow.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ziad-khaled-ai/ziad-khaled-ai/output-3d/profile-night-rainbow.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ziad-khaled-ai/ziad-khaled-ai/output-3d/profile-green-animate.svg" />
+  <img alt="3D Contribution Graph" src="https://raw.githubusercontent.com/ziad-khaled-ai/ziad-khaled-ai/output-3d/profile-night-rainbow.svg" width="100%" />
 </picture>
 
 <br/>
@@ -661,8 +661,8 @@ This table updates automatically via `.github/workflows/update-repos.yml` whenev
 
 | # | Repository | Language | Live | Last push |
 |---:|---|---|---|---|
-| 1 | [mrwhatsit00001-byte](https://github.com/mrwhatsit00001-byte/mrwhatsit00001-byte) | Markdown | -- | 2026-12-14 |
-| 2 | [Ziad-Khaled](https://github.com/mrwhatsit00001-byte/Ziad-Khaled) | Markdown | -- | 2026-08-02 |
+| 1 | [ziad-khaled-ai](https://github.com/ziad-khaled-ai/ziad-khaled-ai) | Markdown | -- | 2026-12-14 |
+| 2 | [Ziad-Khaled](https://github.com/ziad-khaled-ai/Ziad-Khaled) | Markdown | -- | 2026-08-02 |
 <!--END_SECTION:repos-->
 
 ---
@@ -727,7 +727,7 @@ gantt
 
 Interested in collaborating on **Data Science**, **PySpark & Verified ML Systems**, **Explainable AI**, or **Full-Stack / 3D Digital Twin** projects? Reach out anytime.
 
-[![GitHub Profile](https://img.shields.io/badge/Follow%20on-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mrwhatsit00001-byte)
+[![GitHub Profile](https://img.shields.io/badge/Follow%20on-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ziad-khaled-ai)
 [![Explore Projects](https://img.shields.io/badge/Explore-Featured%20Projects-0EA5E9?style=for-the-badge&logo=github&logoColor=white)](#featured-projects)
 
 <br/>
