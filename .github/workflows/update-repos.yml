@@ -1,0 +1,69 @@
+name: Update Public Repositories Table
+
+on:
+  schedule:
+    - cron: "0 12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  repos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build public repositories table
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          gh api "/users/${OWNER}/repos?type=owner&per_page=100&sort=pushed" > /tmp/repos.json
+          python3 - <<'PY'
+          import datetime
+          import json
+          import pathlib
+          import re
+
+          repos = json.load(open("/tmp/repos.json", encoding="utf-8"))
+          repos = [r for r in repos if not r.get("private")]
+          repos.sort(key=lambda r: (r.get("name") or "").lower())
+
+          today = datetime.date.today().isoformat()
+          rows = [
+              f"Complete public inventory (**{len(repos)} repositories**), automatically synced from the GitHub API on `{today}`. `★` marks starred repositories; **Live** links to the repository homepage when set.",
+              "",
+              "| # | Repository | Language | Live | Last push |",
+              "|---:|---|---|---|---|",
+          ]
+          for i, r in enumerate(repos, 1):
+              name = r["name"]
+              url = r["html_url"]
+              stars = r.get("stargazers_count", 0)
+              star_str = f" ★ {stars}" if stars > 0 else ""
+              lang = r.get("language") or "--"
+              hp = (r.get("homepage") or "").strip()
+              if hp and not hp.startswith(("http://", "https://")):
+                  hp = "https://" + hp
+              live = f"[site]({hp})" if hp else "--"
+              pushed = (r.get("pushed_at") or "")[:10] or "--"
+              rows.append(f"| {i} | [{name}]({url}){star_str} | {lang} | {live} | {pushed} |")
+
+          block = "\n".join(rows)
+          p = pathlib.Path("README.md")
+          text = p.read_text(encoding="utf-8")
+          pattern = r"(?s)(<!--START_SECTION:repos-->).*?(<!--END_SECTION:repos-->)"
+          if not re.search(pattern, text):
+              raise SystemExit("repos markers not found")
+          p.write_text(
+              re.sub(pattern, lambda m: m.group(1) + "\n" + block + "\n" + m.group(2), text),
+              encoding="utf-8",
+          )
+          PY
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || git commit -m "chore: sync public repositories table"
+          git push

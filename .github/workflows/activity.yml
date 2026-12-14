@@ -1,0 +1,107 @@
+name: Update Recent Activity
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  activity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build activity feed
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          gh api "/users/${OWNER}/events/public?per_page=100" > /tmp/events.json
+          python3 - <<'PY'
+          import json
+          import pathlib
+          import re
+          import subprocess
+
+          try:
+              events = json.load(open("/tmp/events.json", encoding="utf-8"))
+          except Exception:
+              events = []
+
+          repo_cache = {}
+          def repo_exists(name):
+              if name not in repo_cache:
+                  repo_cache[name] = subprocess.run(
+                      ["gh", "api", "repos/" + name],
+                      stdout=subprocess.DEVNULL,
+                      stderr=subprocess.DEVNULL,
+                  ).returncode == 0
+              return repo_cache[name]
+
+          lines = []
+          for e in events:
+              try:
+                  t = e.get("type", "")
+                  repo = e.get("repo", {}).get("name", "")
+                  if not repo or not repo_exists(repo):
+                      continue
+                  rurl = f"https://github.com/{repo}"
+                  payload = e.get("payload", {}) or {}
+                  if t == "PushEvent" and payload.get("commits"):
+                      n = len(payload["commits"])
+                      lines.append(f"- Pushed {n} commit{'s' if n > 1 else ''} to [{repo}]({rurl})")
+                  elif t == "ReleaseEvent":
+                      rel = payload.get("release", {}) or {}
+                      if rel.get("tag_name"):
+                          label = rel.get("name") or rel["tag_name"]
+                          lines.append(f"- Published release [{label}]({rel.get('html_url', rurl)}) in [{repo}]({rurl})")
+                  elif t == "CreateEvent":
+                      ref_type = payload.get("ref_type", "")
+                      ref = payload.get("ref", "")
+                      if ref_type == "tag" and ref:
+                          lines.append(f"- Created tag `{ref}` in [{repo}]({rurl})")
+                      elif ref_type == "repository":
+                          lines.append(f"- Created repository [{repo}]({rurl})")
+                  elif t == "PullRequestEvent":
+                      pr = payload.get("pull_request", {}) or {}
+                      action = payload.get("action", "updated").capitalize()
+                      if pr.get("title"):
+                          lines.append(f"- {action} pull request [{pr['title']}]({pr.get('html_url', rurl)}) in [{repo}]({rurl})")
+                  elif t == "IssuesEvent":
+                      issue = payload.get("issue", {}) or {}
+                      action = payload.get("action", "updated").capitalize()
+                      if issue.get("title"):
+                          lines.append(f"- {action} issue [{issue['title']}]({issue.get('html_url', rurl)}) in [{repo}]({rurl})")
+                  elif t == "ForkEvent":
+                      lines.append(f"- Forked [{repo}]({rurl})")
+                  elif t == "WatchEvent":
+                      lines.append(f"- Starred [{repo}]({rurl})")
+              except Exception:
+                  continue
+              if len(lines) >= 8:
+                  break
+
+          if not lines:
+              print("No new public events found; keeping existing highlights.")
+              raise SystemExit(0)
+
+          block = "\n".join(lines)
+          p = pathlib.Path("README.md")
+          text = p.read_text(encoding="utf-8")
+          pattern = r"(?s)(<!--START_SECTION:activity-->).*?(<!--END_SECTION:activity-->)"
+          if not re.search(pattern, text):
+              raise SystemExit("activity markers not found")
+          p.write_text(
+              re.sub(pattern, lambda m: m.group(1) + "\n" + block + "\n" + m.group(2), text),
+              encoding="utf-8",
+          )
+          PY
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || git commit -m "chore: update recent activity"
+          git push
