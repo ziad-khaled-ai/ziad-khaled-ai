@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,33:6366F1,66:8B5CF6,100:14B8A6&height=210&section=header&text=Ziad%20Khaled&desc=Data%20Scientist%20%C2%B7%20AI%20%26%20PySpark%20Systems%20Engineer&descAlign=50&descAlignY=63&fontSize=52&fontAlign=50&fontAlignY=36&animation=fadeIn&fontColor=ffffff&descSize=18" alt="Ziad Khaled Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,33:6366F1,66:8B5CF6,100:14B8A6&height=210&section=header&text=Ziad%20Khaled&desc=Data%20Scientist%20%C2%B7%20AI%20%C2%B7%20PySpark%20Systems%20Engineer&descAlign=50&descAlignY=63&fontSize=52&fontAlign=50&fontAlignY=36&animation=fadeIn&fontColor=ffffff&descSize=18" alt="Ziad Khaled Header" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=850&color=38BDF8&center=true&vCenter=true&repeat=true&width=920&height=55&lines=Data+Scientist+%C2%B7+AI+%26+ML+Systems+Engineer;Verified+Arabic+NLP+%C2%B7+PySpark+SQL+Synthesis+%26+Z3+SMT;Explainable+AI+(TreeSHAP)+%C2%B7+Multi-Agent+Reinforcement+Learning;IoT+%2B+Three.js+3D+Digital+Twins+%C2%B7+Full-Stack+Engineering;Semantic+Web+(OWL+2+DL+%C2%B7+HermiT+%C2%B7+SPARQL+1.1);B.Sc.+Data+Science+%40+Helwan+National+University" alt="Typing SVG" />
 
