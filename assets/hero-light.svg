@@ -86,7 +86,7 @@
       <text x="52" y="160" fill="#171918" font-size="78" font-weight="800" letter-spacing="-3.2">Ziad Khaled<tspan fill="#ed4c22">.</tspan></text>
 
       <!-- Concise Positioning -->
-      <text x="54" y="200" fill="#4a5554" font-size="20.5" font-weight="500" letter-spacing="-0.3">AI Researcher &amp; Systems Engineer · Building systems that verify what they compute.</text>
+      <text x="54" y="200" fill="#4a5554" font-size="18" font-weight="500" letter-spacing="-0.2">AI Researcher &amp; Systems Engineer · Building systems that verify what they compute.</text>
 
       <!-- Verified Telemetry Chips -->
       <g font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" font-weight="600">
