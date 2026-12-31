@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Ziad Khaled — Veriales Research</title>
+  <desc id="hero-desc">AI Researcher and Systems Engineer building verifiable compilers, explainable neural systems, and interactive 3D digital twins.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ebe7de"/>
+      <stop offset="55%" stop-color="#f4f1ea"/>
+      <stop offset="100%" stop-color="#e4dfd3"/>
+    </linearGradient>
+    <radialGradient id="auraA" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#23667c" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#23667c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="auraB" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ed4c22" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#ed4c22" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="spark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="30%" stop-color="#ed4c22" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#ed4c22" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#216377" opacity="0.18"/>
+    </pattern>
+    <clipPath id="clip"><rect width="1200" height="340" rx="20"/></clipPath>
+    <style>
+      .pulse { animation: pulse 4.2s ease-in-out infinite; transform-origin: 948px 170px; }
+      .spin-slow { animation: drift 36s linear infinite; transform-origin: 948px 170px; }
+      @keyframes pulse { 0%,100% { opacity: 0.72; } 50% { opacity: 1; } }
+      @keyframes drift { from { transform: rotate(-10deg); } to { transform: rotate(350deg); } }
+      @media (prefers-reduced-motion: reduce) {
+        .pulse, .spin-slow { animation: none !important; }
+        .comet { display: none !important; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="340" fill="url(#bg)"/>
+    <rect x="520" y="0" width="680" height="340" fill="url(#dotgrid)"/>
+    <ellipse cx="948" cy="170" rx="310" ry="210" fill="url(#auraA)"/>
+    <ellipse cx="220" cy="280" rx="280" ry="180" fill="url(#auraB)"/>
+
+    <!-- Signal Contour Field -->
+    <g><path d="M -20 172.5 C 310 72.5, 760 256.0, 1220 93.0" stroke="#216377" stroke-width="0.75" opacity="0.14" fill="none"/><path d="M -20 182.0 C 310 96.7, 760 261.2, 1220 104.0" stroke="#216377" stroke-width="0.81" opacity="0.21" fill="none"/><path d="M -20 191.5 C 310 119.2, 760 262.5, 1220 115.0" stroke="#ed4c22" stroke-width="0.86" opacity="0.28" fill="none"/><path d="M -20 201.0 C 310 138.5, 760 260.3, 1220 126.0" stroke="#216377" stroke-width="0.92" opacity="0.33" fill="none"/><path d="M -20 210.5 C 310 153.4, 760 255.5, 1220 137.0" stroke="#216377" stroke-width="0.97" opacity="0.37" fill="none"/><path d="M -20 220.0 C 310 163.0, 760 248.8, 1220 148.0" stroke="#216377" stroke-width="1.02" opacity="0.38" fill="none"/><path d="M -20 229.5 C 310 167.1, 760 241.5, 1220 159.0" stroke="#216377" stroke-width="1.08" opacity="0.37" fill="none"/><path d="M -20 239.0 C 310 165.9, 760 234.7, 1220 170.0" stroke="#216377" stroke-width="1.14" opacity="0.33" fill="none"/><path d="M -20 248.5 C 310 160.1, 760 229.3, 1220 181.0" stroke="#ed4c22" stroke-width="1.19" opacity="0.28" fill="none"/><path d="M -20 258.0 C 310 151.0, 760 226.5, 1220 192.0" stroke="#216377" stroke-width="1.25" opacity="0.21" fill="none"/><path d="M -20 267.5 C 310 139.9, 760 227.0, 1220 203.0" stroke="#216377" stroke-width="1.30" opacity="0.14" fill="none"/></g>
+
+    <!-- Traveling Luminous Signal Comet -->
+    <path id="comet-track" d="M -20 278 C 320 218, 720 278, 1220 148" stroke="#ed4c22" stroke-width="1.2" opacity="0.34" fill="none"/>
+    <circle class="comet" r="11" fill="url(#spark)">
+      <animateMotion dur="8.5s" repeatCount="indefinite" path="M -20 278 C 320 218, 720 278, 1220 148"/>
+    </circle>
+    <circle class="comet" r="2.6" fill="#ffffff">
+      <animateMotion dur="8.5s" repeatCount="indefinite" path="M -20 278 C 320 218, 720 278, 1220 148"/>
+    </circle>
+
+    <!-- Right-Side Architectural Astrolabe + Neural Verification Core -->
+    <g transform="rotate(-11 948 170)">
+      <ellipse cx="948" cy="170" rx="206" ry="92" fill="none" stroke="#216377" stroke-width="0.9" stroke-dasharray="2 7" opacity="0.38"/>
+      <ellipse cx="948" cy="170" rx="186" ry="82" fill="none" stroke="#216377" stroke-width="1.5" opacity="0.54"/>
+      <ellipse cx="948" cy="170" rx="168" ry="73" fill="none" stroke="#216377" stroke-width="0.85" opacity="0.28"/>
+      <path d="M1123.8 170.0L1143.3 170.0M1127.2 180.4L1136.8 181.0M1122.6 190.6L1132.0 191.7M1115.0 200.5L1124.0 202.1M1100.2 208.7L1117.1 213.1M1091.4 218.5L1099.1 221.1M1075.8 226.4L1082.7 229.4M1058.1 233.2L1063.9 236.6M1035.9 237.1L1045.7 244.6M1017.2 243.6L1020.9 247.6M994.8 247.0L997.3 251.1M971.6 249.0L972.9 253.2M948.0 247.5L948.0 256.1M924.4 249.0L923.1 253.2M901.2 247.0L898.7 251.1M878.8 243.6L875.1 247.6M860.1 237.1L850.4 244.6M837.9 233.2L832.1 236.6M820.2 226.4L813.3 229.4M804.6 218.5L796.9 221.1M795.8 208.7L778.9 213.1M781.0 200.5L772.0 202.1M773.4 190.6L764.0 191.7M768.8 180.4L759.2 181.0M772.2 170.0L752.7 170.0M768.8 159.6L759.2 159.0M773.4 149.4L764.0 148.3M781.0 139.5L772.0 137.9M795.8 131.3L778.9 127.0M804.6 121.5L796.9 118.9M820.2 113.6L813.3 110.6M837.9 106.8L832.1 103.4M860.1 102.9L850.3 95.4M878.8 96.4L875.1 92.4M901.2 93.0L898.7 88.9M924.4 91.0L923.1 86.8M948.0 92.5L948.0 83.9M971.6 91.0L972.9 86.8M994.8 93.0L997.3 88.9M1017.2 96.4L1020.9 92.4M1035.9 102.9L1045.7 95.4M1058.1 106.8L1063.9 103.4M1075.8 113.6L1082.7 110.6M1091.4 121.5L1099.1 118.9M1100.2 131.3L1117.1 126.9M1115.0 139.5L1124.0 137.9M1122.6 149.4L1132.0 148.3M1127.2 159.6L1136.8 159.0" stroke="#216377" stroke-width="0.95" opacity="0.42" fill="none"/>
+      <path d="M 1006 92 A 186 82 0 0 1 1126 148" fill="none" stroke="#ed4c22" stroke-width="2.4" stroke-linecap="round" opacity="0.92"/>
+      <circle cx="1106.6" cy="127.1" r="2.8" fill="#216377" opacity="0.82"/><circle cx="1106.6" cy="127.1" r="5.5" fill="none" stroke="#216377" stroke-width="0.8" opacity="0.32"/><circle cx="1122.9" cy="197.9" r="11" fill="#ed4c22" opacity="0.22"/><circle cx="1122.9" cy="197.9" r="4.8" fill="#ed4c22"/><circle cx="1122.9" cy="197.9" r="8.5" fill="none" stroke="#ed4c22" stroke-width="1.3" opacity="0.85"/><circle cx="1007.5" cy="247.7" r="2.8" fill="#216377" opacity="0.82"/><circle cx="1007.5" cy="247.7" r="5.5" fill="none" stroke="#216377" stroke-width="0.8" opacity="0.32"/><circle cx="847.3" cy="238.9" r="2.8" fill="#216377" opacity="0.82"/><circle cx="847.3" cy="238.9" r="5.5" fill="none" stroke="#216377" stroke-width="0.8" opacity="0.32"/><circle cx="763.0" cy="178.3" r="2.8" fill="#216377" opacity="0.82"/><circle cx="763.0" cy="178.3" r="5.5" fill="none" stroke="#216377" stroke-width="0.8" opacity="0.32"/><circle cx="817.9" cy="111.4" r="2.8" fill="#216377" opacity="0.82"/><circle cx="817.9" cy="111.4" r="5.5" fill="none" stroke="#216377" stroke-width="0.8" opacity="0.32"/><circle cx="970.9" cy="88.6" r="2.8" fill="#216377" opacity="0.82"/><circle cx="970.9" cy="88.6" r="5.5" fill="none" stroke="#216377" stroke-width="0.8" opacity="0.32"/>
+    </g>
+    <g transform="rotate(13 948 170)" opacity="0.28">
+      <ellipse cx="948" cy="170" rx="198" ry="74" fill="none" stroke="#ed4c22" stroke-width="0.95"/>
+    </g>
+    <g class="pulse"><path d="M 948 170 Q 982.2 184.0 1030.7 148.3" stroke="#ed4c22" stroke-width="1.35" opacity="0.62" fill="none"/><circle cx="1030.7" cy="148.3" r="2.6" fill="#ed4c22" opacity="0.85"/><path d="M 948 170 Q 982.6 203.0 1049.9 173.1" stroke="#216377" stroke-width="0.9" opacity="0.34" fill="none"/><path d="M 948 170 Q 969.7 223.0 1053.2 205.2" stroke="#216377" stroke-width="0.9" opacity="0.34" fill="none"/><circle cx="1053.2" cy="205.2" r="1.8" fill="#216377" opacity="0.85"/><path d="M 948 170 Q 945.8 202.2 1035.9 239.0" stroke="#ed4c22" stroke-width="1.35" opacity="0.62" fill="none"/><path d="M 948 170 Q 925.4 209.8 978.2 229.5" stroke="#216377" stroke-width="0.9" opacity="0.34" fill="none"/><circle cx="978.2" cy="229.5" r="2.6" fill="#216377" opacity="0.85"/><path d="M 948 170 Q 898.7 207.3 943.6 243.4" stroke="#216377" stroke-width="0.9" opacity="0.34" fill="none"/><path d="M 948 170 Q 912.1 180.6 899.1 245.7" stroke="#ed4c22" stroke-width="1.35" opacity="0.62" fill="none"/><circle cx="899.1" cy="245.7" r="1.8" fill="#ed4c22" opacity="0.85"/><path d="M 948 170 Q 896.1 167.5 852.2 233.3" stroke="#216377" stroke-width="0.9" opacity="0.34" fill="none"/><path d="M 948 170 Q 888.6 145.6 865.3 191.7" stroke="#216377" stroke-width="0.9" opacity="0.34" fill="none"/><circle cx="865.3" cy="191.7" r="2.6" fill="#216377" opacity="0.85"/><path d="M 948 170 Q 922.7 145.9 846.1 166.9" stroke="#ed4c22" stroke-width="1.35" opacity="0.62" fill="none"/><path d="M 948 170 Q 930.9 128.3 842.8 134.8" stroke="#216377" stroke-width="0.9" opacity="0.34" fill="none"/><circle cx="842.8" cy="134.8" r="1.8" fill="#216377" opacity="0.85"/><path d="M 948 170 Q 951.8 114.0 860.1 101.0" stroke="#216377" stroke-width="0.9" opacity="0.34" fill="none"/><path d="M 948 170 Q 964.5 140.9 917.8 110.5" stroke="#ed4c22" stroke-width="1.35" opacity="0.62" fill="none"/><circle cx="917.8" cy="110.5" r="2.6" fill="#ed4c22" opacity="0.85"/><path d="M 948 170 Q 986.8 140.6 952.4 96.6" stroke="#216377" stroke-width="0.9" opacity="0.34" fill="none"/><path d="M 948 170 Q 1010.3 151.5 996.9 94.3" stroke="#216377" stroke-width="0.9" opacity="0.34" fill="none"/><circle cx="996.9" cy="94.3" r="1.8" fill="#216377" opacity="0.85"/><path d="M 948 170 Q 985.9 171.8 1043.8 106.7" stroke="#ed4c22" stroke-width="1.35" opacity="0.62" fill="none"/></g>
+    
+    <g transform="translate(948 170)">
+      <polygon points="0,-36 32,-18 32,18 0,36 -32,18 -32,-18" fill="#f7f4ed" stroke="#216377" stroke-width="1.6" opacity="0.96"/>
+      <path d="M 0 -36 V 0 M 0 0 L 32 -18 M 0 0 L -32 -18 M 0 0 V 36" stroke="#216377" stroke-width="1.15" opacity="0.55" fill="none"/>
+      <polygon points="0,-22 19,-11 0,0 -19,-11" fill="#ed4c22" opacity="0.18"/>
+      <path d="M -11 2 L -3 10 L 13 -8" stroke="#ed4c22" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </g>
+
+    <!-- Left-Side Editorial Identity -->
+    <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
+      <!-- Brand Monogram + Veriales Eyebrow -->
+      <rect x="52" y="42" width="244" height="30" rx="15" fill="#efeae0" stroke="#c9c2b4" stroke-width="1"/>
+      <path d="M 67 51 L 75 63 L 83 51 M 86 51 L 78 63" stroke="#ed4c22" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <text x="98" y="61" fill="#ed4c22" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="2.2">VERIALES RESEARCH</text>
+
+      <!-- Name -->
+      <text x="52" y="160" fill="#171918" font-size="78" font-weight="800" letter-spacing="-3.2">Ziad Khaled<tspan fill="#ed4c22">.</tspan></text>
+
+      <!-- Concise Positioning -->
+      <text x="54" y="200" fill="#4a5554" font-size="20.5" font-weight="500" letter-spacing="-0.3">AI Researcher &amp; Systems Engineer · Building systems that verify what they compute.</text>
+
+      <!-- Verified Telemetry Chips -->
+      <g font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" font-weight="600">
+        <rect x="52" y="236" width="166" height="34" rx="8" fill="#efeae0" stroke="#c9c2b4" stroke-width="1"/>
+        <circle cx="68" cy="253" r="3.5" fill="#ed4c22"/>
+        <text x="80" y="257" fill="#171918">58/59 Spark 4.2</text>
+
+        <rect x="230" y="236" width="142" height="34" rx="8" fill="#efeae0" stroke="#c9c2b4" stroke-width="1"/>
+        <circle cx="246" cy="253" r="3.5" fill="#216377"/>
+        <text x="258" y="257" fill="#171918">158 Mutants</text>
+
+        <rect x="384" y="236" width="146" height="34" rx="8" fill="#efeae0" stroke="#c9c2b4" stroke-width="1"/>
+        <circle cx="400" cy="253" r="3.5" fill="#ed4c22"/>
+        <text x="412" y="257" fill="#171918">1,546 pytest</text>
+
+        <rect x="542" y="236" width="176" height="34" rx="8" fill="#efeae0" stroke="#c9c2b4" stroke-width="1"/>
+        <circle cx="558" cy="253" r="3.5" fill="#216377"/>
+        <text x="570" y="257" fill="#171918">SYNAPSE + ATLAS</text>
+      </g>
+
+      <!-- Subtle bottom coordinate line -->
+      <text x="54" y="308" fill="#717b79" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" letter-spacing="1.4">COMPILER VERIFICATION  /  ARABIC NLP &amp; RAG  /  EXPLAINABLE MARL  /  3D DIGITAL TWINS</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="339" rx="19.5" fill="none" stroke="#cfc9bc" stroke-width="1"/>
+</svg>

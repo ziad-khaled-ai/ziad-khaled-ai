@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 268" width="1200" height="268" role="img" aria-labelledby="sw-title sw-desc">
+  <title id="sw-title">SparkWeave-Arabic Wave 3 Differential Verification</title>
+  <desc id="sw-desc">58 of 59 single-column cases matched between Python and Spark 4.2 SQL. Case 59 caught a three-valued logic divergence where Python formats None as text while Spark SQL propagates NULL.</desc>
+  <defs>
+    <linearGradient id="sw-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#09131c"/>
+      <stop offset="100%" stop-color="#0a1824"/>
+    </linearGradient>
+    <style>
+      .warn-pulse { animation: wp 2.6s ease-in-out infinite; }
+      @keyframes wp { 0%,100% { opacity: 1; } 50% { opacity: 0.58; } }
+      @media (prefers-reduced-motion: reduce) { .warn-pulse { animation: none !important; } }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="1199" height="267" rx="18" fill="url(#sw-bg)" stroke="#1d3444" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="1199" height="3" rx="1.5" fill="#b9ff43" opacity="0.85"/>
+
+  <!-- Left Panel: 59-Cell Wave 3 Matrix -->
+  <text x="42" y="42" fill="#b9ff43" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.6">WAVE 3 · LIVE SPARK 4.2 BENCHMARK</text>
+  <text x="42" y="66" fill="#f0f5f2" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="-0.6">58 / 59 <tspan fill="#9ab4be" font-size="14.5" font-weight="500">exact row matches</tspan></text>
+  <rect x="42" y="82" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.72"/><rect x="69" y="82" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.85"/><rect x="96" y="82" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.98"/><rect x="123" y="82" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.78"/><rect x="150" y="82" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.92"/><rect x="177" y="82" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.72"/><rect x="204" y="82" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.85"/><rect x="231" y="82" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.98"/><rect x="258" y="82" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.78"/><rect x="285" y="82" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.92"/><rect x="312" y="82" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.72"/><rect x="339" y="82" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.85"/><rect x="42" y="109" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.98"/><rect x="69" y="109" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.78"/><rect x="96" y="109" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.92"/><rect x="123" y="109" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.72"/><rect x="150" y="109" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.85"/><rect x="177" y="109" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.98"/><rect x="204" y="109" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.78"/><rect x="231" y="109" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.92"/><rect x="258" y="109" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.72"/><rect x="285" y="109" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.85"/><rect x="312" y="109" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.98"/><rect x="339" y="109" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.78"/><rect x="42" y="136" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.92"/><rect x="69" y="136" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.72"/><rect x="96" y="136" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.85"/><rect x="123" y="136" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.98"/><rect x="150" y="136" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.78"/><rect x="177" y="136" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.92"/><rect x="204" y="136" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.72"/><rect x="231" y="136" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.85"/><rect x="258" y="136" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.98"/><rect x="285" y="136" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.78"/><rect x="312" y="136" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.92"/><rect x="339" y="136" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.72"/><rect x="42" y="163" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.85"/><rect x="69" y="163" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.98"/><rect x="96" y="163" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.78"/><rect x="123" y="163" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.92"/><rect x="150" y="163" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.72"/><rect x="177" y="163" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.85"/><rect x="204" y="163" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.98"/><rect x="231" y="163" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.78"/><rect x="258" y="163" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.92"/><rect x="285" y="163" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.72"/><rect x="312" y="163" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.85"/><rect x="339" y="163" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.98"/><rect x="42" y="190" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.78"/><rect x="69" y="190" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.92"/><rect x="96" y="190" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.72"/><rect x="123" y="190" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.85"/><rect x="150" y="190" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.98"/><rect x="177" y="190" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.78"/><rect x="204" y="190" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.92"/><rect x="231" y="190" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.72"/><rect x="258" y="190" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.85"/><rect x="285" y="190" width="21" height="21" rx="4" fill="#b9ff43" opacity="0.98"/><g class="warn-pulse">
+        <rect x="309" y="187" width="27" height="27" rx="9" fill="#ff7e4f" opacity="0.24"/>
+        <rect x="312" y="190" width="21" height="21" rx="10.5" fill="#ff7e4f"/>
+      </g>
+  <text x="42" y="239" fill="#6c8793" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11">■ 58 matched   ● #59 udf_091_boundary_fstring</text>
+
+  <!-- Vertical Divider -->
+  <line x1="406" y1="28" x2="406" y2="240" stroke="#1d3444" stroke-width="1"/>
+
+  <!-- Right Panel: Three-Valued Logic Counterexample Trace -->
+  <text x="438" y="42" fill="#ff7e4f" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.6">COUNTEREXAMPLE CAUGHT · THREE-VALUED LOGIC</text>
+  <text x="438" y="70" fill="#f0f5f2" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="23" font-weight="800" letter-spacing="-0.6">When does a missing value become a literal word?</text>
+
+  <!-- Input Pill -->
+  <rect x="438" y="92" width="142" height="76" rx="10" fill="#0d1d29" stroke="#244152" stroke-width="1"/>
+  <text x="454" y="116" fill="#6c8793" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" letter-spacing="1">INPUT VALUE</text>
+  <text x="454" y="148" fill="#f0f5f2" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="18.5" font-weight="700">x = None</text>
+
+  <!-- Arrows -->
+  <path d="M 580 116 H 608 M 602 111 L 608 116 L 602 121" stroke="#ff7e4f" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+  <path d="M 580 144 H 608 M 602 139 L 608 144 L 602 149" stroke="#71eafa" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+
+  <!-- Python Box -->
+  <rect x="616" y="90" width="292" height="36" rx="8" fill="rgba(255,126,79,0.16)" stroke="#ff7e4f" stroke-width="1"/>
+  <text x="630" y="113" fill="#f0f5f2" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13"><tspan fill="#ff7e4f" font-weight="700">Python</tspan>  f"[{x}]"  →  "[None]"</text>
+
+  <!-- Spark Box -->
+  <rect x="616" y="134" width="292" height="36" rx="8" fill="rgba(113,234,250,0.14)" stroke="#71eafa" stroke-width="1"/>
+  <text x="630" y="157" fill="#f0f5f2" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13"><tspan fill="#71eafa" font-weight="700">Spark</tspan>   concat(...) →  NULL</text>
+
+  <!-- Rightmost Verdict Pill -->
+  <rect x="924" y="90" width="234" height="80" rx="10" fill="#0d1d29" stroke="#2c5163" stroke-width="1"/>
+  <text x="940" y="115" fill="#b9ff43" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1">VERIFIED AUDIT</text>
+  <text x="940" y="138" fill="#f0f5f2" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="700">158 / 158 Mutants</text>
+  <text x="940" y="158" fill="#9ab4be" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11">≤20.4× (10K, 1-col) · 1,546 tests</text>
+
+  <!-- Bottom Action Strip -->
+  <rect x="438" y="194" width="720" height="44" rx="10" fill="#0d1d29" stroke="#244152" stroke-width="1"/>
+  <text x="456" y="221" fill="#9ab4be" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5">AST Static Gate → Translator → CEGIS + Z3 SMT Verifier → Native Spark SQL</text>
+  <text x="1140" y="221" text-anchor="end" fill="#b9ff43" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12.5" font-weight="700">TRY LIVE LAB ↗</text>
+</svg>
