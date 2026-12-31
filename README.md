@@ -101,7 +101,7 @@ Open any system to read its engineering case study in **SYNAPSE** or step inside
 | **MIZAN Legal Assistant** | Arabic NLP · RAG | AraBERT 7-domain router · BiLSTM chunking · FAISS + BM25 RRF · `0.24` BGE-M3 refusal gate · SILMA-9B | [Case](https://ziad-khaled-ai.github.io/#case/mizan) · [3D](https://ziad-khaled-ai.github.io/?atlas=mizan) |
 | **BYD EV Service Center** | Interactive 3D Web | Procedural Three.js / R3F sedan · Bilingual RTL/EN booking lookup · Express + SQLite + JWT workshop portal | [Case](https://ziad-khaled-ai.github.io/#case/byd) · [3D](https://ziad-khaled-ai.github.io/?atlas=byd) |
 | **Music Streaming Ontology** | Semantic Web · KG | Formal W3C OWL 2 DL schema (`21` classes, `61` individuals) · HermiT `0` violations · SPARQL 1.1 & VOWL 2 | [Case](https://ziad-khaled-ai.github.io/#case/ontology) · [3D](https://ziad-khaled-ai.github.io/?atlas=ontology) |
-| **Prova v4** | Experimentation · Ledger | Zero-dep Python + TypeScript · Sequential stats · PostgreSQL FORCE RLS · SHA-256 Merkle chain (`200` parity vectors) | [Case](https://ziad-khaled-ai.github.io/#case/prova) · [3D](https://ziad-khaled-ai.github.io/?atlas=prova) |
+| **Prova v4** | Experimentation · Ledger | Zero-dep Python + TypeScript · Sequential stats · `200`-vector HMAC assignment parity · SHA-256 Merkle chain · Postgres RLS DDL + SQLite runtime (`70` tests) | [Case](https://ziad-khaled-ai.github.io/#case/prova) · [3D](https://ziad-khaled-ai.github.io/?atlas=prova) |
 
 <details>
 <summary>System architecture diagrams (Classroom Twin, MARL TreeSHAP, MIZAN RAG) &amp; additional builds</summary>
