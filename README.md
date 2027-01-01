@@ -270,7 +270,7 @@ Open to collaborating on **counterexample-guided verification**, **verifiable re
 
 | Repository | Last push (UTC) |
 | --- | --- |
-| [ziad-khaled-ai](https://github.com/ziad-khaled-ai/ziad-khaled-ai) | 2026-12-31 |
+| [ziad-khaled-ai](https://github.com/ziad-khaled-ai/ziad-khaled-ai) | 2027-01-01 |
 | [ziad-khaled-ai.github.io](https://github.com/ziad-khaled-ai/ziad-khaled-ai.github.io) | 2026-12-31 |
 | [null-semantics](https://github.com/ziad-khaled-ai/null-semantics) | 2026-12-31 |
 
